@@ -1,1 +1,1 @@
-[Change log]
+[[Change log|internal-ref]]
