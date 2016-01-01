@@ -1,7 +1,7 @@
 - Changes after 0.1 release  
 Enhancement:  
-Bug Fix:  
 refine:  
+Bug Fix:  
 Refactoring:  
 Tests:  
 Documentation:  
