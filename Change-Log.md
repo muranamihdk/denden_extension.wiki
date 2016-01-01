@@ -1,9 +1,9 @@
-- After 0.1 release
+- Changes after 0.1 release
 Enhancement:  
-refine:  
-Tests:  
-Refactoring:  
 Bug Fix:  
+refine:  
+Refactoring:  
+Tests:  
 Documentation:  
 
 - 0.1 (2015-08-23) -- first experimental release
